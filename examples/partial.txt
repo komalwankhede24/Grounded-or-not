@@ -1,0 +1,4 @@
+REFERENCE:
+Customers can request a refund within 10 days of receiving the product. The product must be unused and returned with its original packaging. Refunds are processed within 7 business days after approval.
+ANSWER:
+Customers can request a refund within 10 days of receiving the product. The product must be unused. Refunds are processed within 3 business days after approval.

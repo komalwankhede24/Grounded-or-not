@@ -1,0 +1,5 @@
+REFERENCE:
+The company provides free standard shipping on all orders above ₹500. Orders are usually delivered within 5 business days.
+
+ANSWER:
+The company provides free shipping on all orders above ₹300. Customers also receive a 20% discount on every order.

@@ -1,0 +1,5 @@
+REFERENCE:
+Customers can return products within 7 days of delivery. The product must be unused and in its original packaging.
+
+ANSWER:
+Customers can return products within 7 days of delivery. Products must be unused and in their original packaging.
